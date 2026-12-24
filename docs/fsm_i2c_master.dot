@@ -1,0 +1,30 @@
+digraph fsm {
+  graph [rankdir=TB, nodesep=0.55, ranksep=0.42, fontname="Liberation Serif", dpi=200];
+  node  [shape=box, style="rounded,filled", fillcolor="#D9E2F3", color="#2F5496", fontname="Liberation Serif", fontsize=13, margin="0.14,0.06"];
+  edge  [fontname="Liberation Serif", fontsize=11, color="#404040"];
+  IDLE  [label=<<b>IDLE</b><br/>SCL = 1, SDA = z, busy = 0>, fillcolor="#E2EFDA", color="#548235"];
+  START [label=<<b>START</b><br/>SDA 1→0 при SCL = 1>];
+  ADDR  [label=<<b>ADDR</b><br/>7 біт адреси + R/W>];
+  ACKA  [label=<<b>ACK_ADDR</b><br/>SDA = z, читаємо ACK>];
+  WR    [label=<<b>WR_DATA</b><br/>Tx: 8 біт на SDA>];
+  RD    [label=<<b>RD_DATA</b><br/>Rx: 8 біт із SDA>];
+  ACKW  [label=<<b>ACK_WR</b><br/>SDA = z, читаємо ACK>];
+  NACK  [label=<<b>NACK_RD</b><br/>SDA = z (NACK)>];
+  STOP  [label=<<b>STOP</b><br/>SDA 0→1 при SCL = 1>, fillcolor="#FBE5D6", color="#C55A11"];
+  {rank=same; WR; RD;} {rank=same; ACKW; NACK;}
+  IDLE -> IDLE [label=" start = 0"];
+  IDLE -> START [label=" start = 1"];
+  START -> ADDR [label=" 4 фази"];
+  ADDR -> ADDR [label=" bit_cnt > 0"];
+  ADDR -> ACKA [label=" bit_cnt = 0"];
+  ACKA -> WR [label="ACK, rw = 0  "];
+  ACKA -> RD [label="  ACK, rw = 1"];
+  WR -> WR [label=" bit_cnt > 0"];
+  RD -> RD [label=" bit_cnt > 0"];
+  WR -> ACKW [label=" bit_cnt = 0"];
+  RD -> NACK [label=" bit_cnt = 0\n rd_valid ← 1"];
+  ACKW -> STOP [label="SDA = 1 ⇒ ack_error ← 1 "];
+  NACK -> STOP;
+  ACKA -> STOP [label=" NACK:\n ack_error ← 1", color="#C00000", fontcolor="#C00000", constraint=false];
+  STOP -> IDLE [label=" 4 фази\n busy ← 0", constraint=false];
+}

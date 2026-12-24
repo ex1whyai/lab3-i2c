@@ -1,0 +1,20 @@
+digraph b {
+  graph [rankdir=LR, nodesep=0.35, ranksep=0.75, fontname="Liberation Serif", dpi=200, compound=true];
+  node [shape=box, style=filled, fillcolor="#D9E2F3", color="#2F5496", fontname="Liberation Serif", fontsize=13, margin="0.15,0.08"];
+  edge [fontname="Liberation Serif", fontsize=11, color="#404040"];
+  in  [shape=plaintext, style="", label="clk, rst\nstart, rw\naddr[6:0]\ndata_in[7:0]"];
+  out [shape=plaintext, style="", label="busy, ack_error\nrd_valid\ndata_out[7:0]"];
+  bus [shape=plaintext, style="", label="scl\nsda"];
+  subgraph cluster_m { label="i2c_master"; fontsize=14; color="#7F7F7F"; style=rounded;
+    div [label="Дільник частоти\ndiv_cnt: 0…124"];
+    fsm [label="FSM (9 станів)\nphase, bit_cnt", fillcolor="#E2EFDA", color="#548235"];
+    tx  [label="u_tx: i2c_tx\nзсувний регістр Tx"];
+    rx  [label="u_rx: i2c_rx\nсинхронізатор +\nзсувний регістр Rx"];
+    od  [label="Відкритий стік\nsda = 0 або z", fillcolor="#FBE5D6", color="#C55A11"];
+  }
+  in -> div; in -> fsm; div -> fsm [label="tick"];
+  fsm -> tx [label="load, shift, din"]; tx -> fsm [label="bit_out"];
+  fsm -> rx [label="sample"]; fsm -> od [label="sda_low"];
+  od -> bus [dir=both]; bus -> rx [label="sda_in", constraint=false]; fsm -> bus [label="scl"];
+  rx -> fsm [label="dout, sda_sync"]; fsm -> out;
+}
