@@ -1,0 +1,29 @@
+
+6. Printing statistics.
+
+=== i2c_master ===
+
+   Number of wires:                118
+   Number of wire bits:            332
+   Number of public wires:          34
+   Number of public wire bits:     101
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                165
+     BUFG                            1
+     CARRY4                          3
+     FDRE                           48
+     FDSE                           14
+     IBUF                           19
+     INV                             5
+     IOBUF                           1
+     LUT2                            5
+     LUT3                           18
+     LUT4                            2
+     LUT5                            9
+     LUT6                           23
+     MUXF7                           4
+     MUXF8                           1
+     OBUF                           12
+

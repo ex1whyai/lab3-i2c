@@ -1,0 +1,484 @@
+Info: Packing constants..
+Info: Inserting IO buffers..
+Info:     IO port 'ack_error' driven by OBUF '$iopadmap$i2c_master.ack_error'
+Info:     IO port 'busy' driven by OBUF '$iopadmap$i2c_master.busy'
+Info:     IO port 'clk' driven by IBUF '$iopadmap$i2c_master.clk'
+Info:     IO port 'rd_valid' driven by OBUF '$iopadmap$i2c_master.rd_valid'
+Info:     IO port 'rst' driven by IBUF '$iopadmap$i2c_master.rst'
+Info:     IO port 'rw' driven by IBUF '$iopadmap$i2c_master.rw'
+Info:     IO port 'scl' driven by OBUF '$iopadmap$i2c_master.scl'
+Info:     IO port 'sda' driven by IOBUF '$iopadmap$i2c_master.sda[0]'
+Info:     IO port 'start' driven by IBUF '$iopadmap$i2c_master.start'
+Info:     IO port 'addr[0]' driven by IBUF '$iopadmap$i2c_master.addr'
+Info:     IO port 'addr[1]' driven by IBUF '$iopadmap$i2c_master.addr_1'
+Info:     IO port 'addr[2]' driven by IBUF '$iopadmap$i2c_master.addr_2'
+Info:     IO port 'addr[3]' driven by IBUF '$iopadmap$i2c_master.addr_3'
+Info:     IO port 'addr[4]' driven by IBUF '$iopadmap$i2c_master.addr_4'
+Info:     IO port 'addr[5]' driven by IBUF '$iopadmap$i2c_master.addr_5'
+Info:     IO port 'addr[6]' driven by IBUF '$iopadmap$i2c_master.addr_6'
+Info:     IO port 'data_in[0]' driven by IBUF '$iopadmap$i2c_master.data_in'
+Info:     IO port 'data_in[1]' driven by IBUF '$iopadmap$i2c_master.data_in_1'
+Info:     IO port 'data_in[2]' driven by IBUF '$iopadmap$i2c_master.data_in_2'
+Info:     IO port 'data_in[3]' driven by IBUF '$iopadmap$i2c_master.data_in_3'
+Info:     IO port 'data_in[4]' driven by IBUF '$iopadmap$i2c_master.data_in_4'
+Info:     IO port 'data_in[5]' driven by IBUF '$iopadmap$i2c_master.data_in_5'
+Info:     IO port 'data_in[6]' driven by IBUF '$iopadmap$i2c_master.data_in_6'
+Info:     IO port 'data_in[7]' driven by IBUF '$iopadmap$i2c_master.data_in_7'
+Info:     IO port 'data_out[0]' driven by OBUF '$iopadmap$i2c_master.data_out'
+Info:     IO port 'data_out[1]' driven by OBUF '$iopadmap$i2c_master.data_out_1'
+Info:     IO port 'data_out[2]' driven by OBUF '$iopadmap$i2c_master.data_out_2'
+Info:     IO port 'data_out[3]' driven by OBUF '$iopadmap$i2c_master.data_out_3'
+Info:     IO port 'data_out[4]' driven by OBUF '$iopadmap$i2c_master.data_out_4'
+Info:     IO port 'data_out[5]' driven by OBUF '$iopadmap$i2c_master.data_out_5'
+Info:     IO port 'data_out[6]' driven by OBUF '$iopadmap$i2c_master.data_out_6'
+Info:     IO port 'data_out[7]' driven by OBUF '$iopadmap$i2c_master.data_out_7'
+Info: Generating output buffer for '$iopadmap$i2c_master.ack_error'
+Info: Generating output buffer for '$iopadmap$i2c_master.busy'
+Info: Generating input buffer for '$iopadmap$i2c_master.clk'
+Info: Generating output buffer for '$iopadmap$i2c_master.rd_valid'
+Info: Generating input buffer for '$iopadmap$i2c_master.rst'
+Info: Generating input buffer for '$iopadmap$i2c_master.rw'
+Info: Generating output buffer for '$iopadmap$i2c_master.scl'
+Info: Generating input buffer for '$iopadmap$i2c_master.sda[0]'
+Info: Generating output buffer for '$iopadmap$i2c_master.sda[0]'
+Info: Generating input buffer for '$iopadmap$i2c_master.start'
+Info: Generating input buffer for '$iopadmap$i2c_master.addr'
+Info: Generating input buffer for '$iopadmap$i2c_master.addr_1'
+Info: Generating input buffer for '$iopadmap$i2c_master.addr_2'
+Info: Generating input buffer for '$iopadmap$i2c_master.addr_3'
+Info: Generating input buffer for '$iopadmap$i2c_master.addr_4'
+Info: Generating input buffer for '$iopadmap$i2c_master.addr_5'
+Info: Generating input buffer for '$iopadmap$i2c_master.addr_6'
+Info: Generating input buffer for '$iopadmap$i2c_master.data_in'
+Info: Generating input buffer for '$iopadmap$i2c_master.data_in_1'
+Info: Generating input buffer for '$iopadmap$i2c_master.data_in_2'
+Info: Generating input buffer for '$iopadmap$i2c_master.data_in_3'
+Info: Generating input buffer for '$iopadmap$i2c_master.data_in_4'
+Info: Generating input buffer for '$iopadmap$i2c_master.data_in_5'
+Info: Generating input buffer for '$iopadmap$i2c_master.data_in_6'
+Info: Generating input buffer for '$iopadmap$i2c_master.data_in_7'
+Info: Generating output buffer for '$iopadmap$i2c_master.data_out'
+Info: Generating output buffer for '$iopadmap$i2c_master.data_out_1'
+Info: Generating output buffer for '$iopadmap$i2c_master.data_out_2'
+Info: Generating output buffer for '$iopadmap$i2c_master.data_out_3'
+Info: Generating output buffer for '$iopadmap$i2c_master.data_out_4'
+Info: Generating output buffer for '$iopadmap$i2c_master.data_out_5'
+Info: Generating output buffer for '$iopadmap$i2c_master.data_out_6'
+Info: Generating output buffer for '$iopadmap$i2c_master.data_out_7'
+Info:     Created 20 IOB33_INBUF_EN cells from:
+Info:             20x IBUF
+Info:     Created 13 IOB33_OUTBUF cells from:
+Info:             12x OBUF
+Info:              1x OBUFT
+Info:     Created 32 PAD cells from:
+Info:             32x PAD
+Info: Preparing clocking...
+Info: Packing constants..
+Info: Packing PLLs...
+Info: Packing global buffers...
+Info: Packing MUX[789]s..
+Info: Packing carries..
+Info:    Grouped 12 MUXCYs and 12 XORCYs into 2 chains.
+Info:    Blasted 0 non-chain MUXCYs and 0 non-chain XORCYs to soft logic
+Info: Packing LUTs..
+Info:     Created 88 SLICE_LUTX cells from:
+Info:             31x LUT1
+Info:              5x LUT2
+Info:             18x LUT3
+Info:              2x LUT4
+Info:              9x LUT5
+Info:             23x LUT6
+Info: Packing DRAM..
+Info:    Transformed 0 tied-low DRAM address inputs to be tied-high
+Info: Packing BRAM..
+Info: Packing flipflops..
+Info:     Created 62 SLICE_FFX cells from:
+Info:             48x FDRE
+Info:             14x FDSE
+Info:     Created 5 SELMUX2_1 cells from:
+Info:              4x MUXF7
+Info:              1x MUXF8
+Info: Constrained 29 LUTFF pairs.
+
+Info: Annotating ports with timing budgets for target frequency 50.00 MHz
+Info: Checksum: 0xd004122b
+
+Info: Device utilisation:
+Info: 	          SLICE_LUTX:    88/65200     0%
+Info: 	           SLICE_FFX:    62/65200     0%
+Info: 	              CARRY4:     3/ 8150     0%
+Info: 	          PSEUDO_GND:     1/18055     0%
+Info: 	          PSEUDO_VCC:     1/18055     0%
+Info: 	               HARD0:     0/ 1980     0%
+Info: 	   RAMB18E1_RAMB18E1:     0/  150     0%
+Info: 	   FIFO18E1_FIFO18E1:     0/   75     0%
+Info: 	RAMBFIFO36E1_RAMBFIFO36E1:     0/   75     0%
+Info: 	   RAMB36E1_RAMB36E1:     0/   75     0%
+Info: 	     DSP48E1_DSP48E1:     0/  120     0%
+Info: 	                 PAD:    32/  730     4%
+Info: 	       IOB33M_OUTBUF:     0/  120     0%
+Info: 	       IOB33S_OUTBUF:     0/  120     0%
+Info: 	        IOB33_OUTBUF:    13/  250     5%
+Info: 	     IOB33M_INBUF_EN:     0/  120     0%
+Info: 	     IOB33S_INBUF_EN:     0/  120     0%
+Info: 	      IOB33_INBUF_EN:    20/  250     8%
+Info: 	IOB33M_TERM_OVERRIDE:     0/  120     0%
+Info: 	IOB33S_TERM_OVERRIDE:     0/  120     0%
+Info: 	 IOB33_TERM_OVERRIDE:     0/  250     0%
+Info: 	       PULL_OR_KEEP1:     0/  490     0%
+Info: 	   IDELAYE2_IDELAYE2:     0/  250     0%
+Info: 	        OLOGICE3_TFF:     0/  250     0%
+Info: 	      OLOGICE3_OUTFF:     0/  250     0%
+Info: 	       OLOGICE3_MISR:     0/  250     0%
+Info: 	 OSERDESE2_OSERDESE2:     0/  250     0%
+Info: 	        ILOGICE3_IFF:     0/  250     0%
+Info: 	ILOGICE3_ZHOLD_DELAY:     0/  250     0%
+Info: 	 ISERDESE2_ISERDESE2:     0/  250     0%
+Info: 	         BUFIO_BUFIO:     0/   20     0%
+Info: 	IDELAYCTRL_IDELAYCTRL:     0/    5     0%
+Info: 	            BUFGCTRL:     1/   32     3%
+Info: 	           SELMUX2_1:     5/25450     0%
+Info: 	           BUFG_BUFG:     0/   32     0%
+Info: 	       BUFHCE_BUFHCE:     0/   72     0%
+Info: 	 PLLE2_ADV_PLLE2_ADV:     0/    5     0%
+Info: 	            INVERTER:     0/  120     0%
+Info: 	              BUFFER:     0/  240     0%
+Info: 	        ILOGICE2_IFF:     0/  250     0%
+Info: 	       OLOGICE2_MISR:     0/  250     0%
+Info: 	      OLOGICE2_OUTFF:     0/  250     0%
+Info: 	        OLOGICE2_TFF:     0/  250     0%
+
+Info: Placed 65 cells based on constraints.
+Info: Creating initial analytic placement for 95 cells, random placement wirelen = 23248.
+Info:     at initial placer iter 0, wirelen = 3150
+Info:     at initial placer iter 1, wirelen = 2917
+Info:     at initial placer iter 2, wirelen = 2861
+Info:     at initial placer iter 3, wirelen = 2833
+Info: Running main analytical placer.
+Info:     at iteration #1, type ALL: wirelen solved = 2812, spread = 3424, legal = 3881; time = 0.01s
+Info:     at iteration #2, type ALL: wirelen solved = 3067, spread = 3305, legal = 3734; time = 0.01s
+Info: HeAP Placer Time: 0.06s
+Info:   of which solving equations: 0.02s
+Info:   of which spreading cells: 0.01s
+Info:   of which strict legalisation: 0.00s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 34, wirelen = 3734
+Info:   at iteration #5: temp = 0.000000, timing cost = 26, wirelen = 3609
+Info:   at iteration #6: temp = 0.000000, timing cost = 46, wirelen = 3609 
+Info: SA placement time 0.02s
+
+Info: Max frequency for clock 'u_rx.clk': 220.12 MHz (PASS at 50.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 1 endpoint(s)
+Info:          + represents [1,1) endpoint(s)
+Info: [ 15457,  15667) |***** 
+Info: [ 15667,  15877) |*********** 
+Info: [ 15877,  16087) |*** 
+Info: [ 16087,  16297) |****************** 
+Info: [ 16297,  16507) |****** 
+Info: [ 16507,  16717) |***** 
+Info: [ 16717,  16927) |******** 
+Info: [ 16927,  17137) |******** 
+Info: [ 17137,  17347) |****** 
+Info: [ 17347,  17557) |*** 
+Info: [ 17557,  17767) | 
+Info: [ 17767,  17977) | 
+Info: [ 17977,  18187) |*** 
+Info: [ 18187,  18397) |* 
+Info: [ 18397,  18607) |* 
+Info: [ 18607,  18817) | 
+Info: [ 18817,  19027) |*** 
+Info: [ 19027,  19237) |********** 
+Info: [ 19237,  19447) |* 
+Info: [ 19447,  19657) |****** 
+Info: Checksum: 0xbdd6423f
+Info: Running post-placement legalisation...
+Info: Routing global clocks...
+Info:     routing clock 'u_rx.clk'
+Info: Running router2...
+Info: Setting up routing resources...
+Info: Running main router loop...
+Info:     iter=1 wires=3118 overused=47 overuse=47 archfail=NA
+Info:     iter=2 wires=3144 overused=0 overuse=0 archfail=0
+Info: 1000 slowest nets by runtime:
+                                                                                u_rx.rst     57 190.1ms
+                        $techmap3580$abc$3429$auto$blifparse.cc:525:parse_blif$3460.A[1]      2 146.1ms
+                                               $abc$3429$auto$rtlil.cc:2600:NotGate$3344      1 70.7ms
+                                                                   $iopadmap$data_out[7]      1 63.2ms
+                                                                          $iopadmap$busy      1 52.3ms
+                                                                      $iopadmap$rd_valid      1 50.5ms
+                        $techmap3568$abc$3429$auto$blifparse.cc:525:parse_blif$3484.A[1]      2 49.9ms
+                        $techmap3576$abc$3429$auto$blifparse.cc:525:parse_blif$3462.A[1]      1 48.3ms
+                        $techmap3569$abc$3429$auto$blifparse.cc:525:parse_blif$3435.A[4]      4 41.5ms
+                                                                   $iopadmap$data_out[3]      1 37.1ms
+                                                                   $iopadmap$data_out[6]      1 22.7ms
+                                    $abc$3429$auto$blifparse.cc:525:parse_blif$3443.A[2]     36 21.7ms
+                                                                   $iopadmap$data_out[5]      1 20.7ms
+                                                                                state[7]     15 18.6ms
+                        $techmap3590$abc$3429$auto$blifparse.cc:525:parse_blif$3456.A[0]      6 18.2ms
+                                                                   $iopadmap$data_out[4]      1 17.2ms
+                                                                   $iopadmap$data_out[1]      1 16.2ms
+                                    $abc$3429$auto$blifparse.cc:525:parse_blif$3443.A[3]     24 15.4ms
+                                                                                  accept     27 13.8ms
+                                                                   $iopadmap$data_out[2]      1 13.5ms
+                                                                   $iopadmap$data_out[0]      1 13.5ms
+                                                                                state[0]     18 12.2ms
+                                  $abc$3429$auto$opt_dff.cc:194:make_patterns_logic$2160      8 10.8ms
+                                                                                state[3]     10 9.3ms
+                                                                                state[4]      7 8.0ms
+                                                                                state[2]     10 7.0ms
+                                    $abc$3429$auto$blifparse.cc:525:parse_blif$3443.A[1]      8 4.5ms
+                                                                              bit_cnt[1]      3 3.9ms
+                                                                                state[6]      6 3.8ms
+                                                                             u_rx.sda_in      1 3.8ms
+                                                                    $iopadmap$data_in[4]      1 3.5ms
+                                                                            u_rx.sync[0]      1 3.5ms
+                                              $auto$alumacc.cc:485:replace_alu$2173.Y[1]      1 3.5ms
+                        $techmap3566$abc$3429$auto$blifparse.cc:525:parse_blif$3442.A[0]      4 3.4ms
+                                                                                state[5]      4 3.4ms
+                                                                              rx_byte[6]      2 3.3ms
+                                                                    $iopadmap$data_in[6]      1 3.2ms
+                                                                         $PACKER_GND_NET     27 3.2ms
+                                                                              rx_byte[1]      2 3.1ms
+                                  $abc$3429$auto$opt_dff.cc:219:make_patterns_logic$2088      1 3.1ms
+                                                                                state[8]      3 3.1ms
+                                                                             u_rx.sample      8 3.0ms
+                                                                              rx_byte[3]      2 3.0ms
+                                                                                state[1]      7 2.9ms
+                                                                              rx_byte[2]      2 2.9ms
+                                                                    $iopadmap$data_in[2]      1 2.8ms
+                                  $abc$3429$auto$opt_dff.cc:219:make_patterns_logic$2156      8 2.6ms
+                                                                              rx_byte[0]      2 2.6ms
+                                                                                phase[0]      6 2.6ms
+                                                                              rx_byte[4]      2 2.6ms
+                                                                    $iopadmap$data_in[0]      1 2.5ms
+                                                                                phase[1]      5 2.5ms
+                                                                              rx_byte[5]      2 2.4ms
+                                       $abc$3429$auto$opt_dff.cc:253:combine_resets$2150      1 2.3ms
+                                                                                  rw_reg      2 2.2ms
+                                                                    $iopadmap$data_in[3]      1 2.1ms
+                                                                              div_cnt[6]      2 2.1ms
+                                                                              bit_cnt[0]      3 2.0ms
+                                                     $auto$clkbufmap.cc:262:execute$3630      1 1.9ms
+                                                                              div_cnt[2]      3 1.8ms
+                                                                                sda_sync      2 1.8ms
+                                  $abc$3429$auto$opt_dff.cc:219:make_patterns_logic$2102      3 1.7ms
+                                              $auto$alumacc.cc:485:replace_alu$2173.Y[2]      1 1.7ms
+                                                                                  tx_bit      1 1.7ms
+                                              $auto$alumacc.cc:485:replace_alu$2167.Y[5]      1 1.7ms
+                                              $auto$alumacc.cc:485:replace_alu$2173.Y[0]      1 1.7ms
+                                                                         $PACKER_VCC_NET     47 1.7ms
+                                  $abc$3429$auto$opt_dff.cc:219:make_patterns_logic$2117      1 1.6ms
+                                  $abc$3429$auto$opt_dff.cc:219:make_patterns_logic$2129      1 1.6ms
+                        $techmap3560$abc$3429$auto$blifparse.cc:525:parse_blif$3449.A[1]      4 1.6ms
+                                                                    $iopadmap$data_in[5]      1 1.5ms
+                                                                              bit_cnt[2]      3 1.5ms
+                                                                    $iopadmap$data_in[1]      1 1.4ms
+                        $techmap3585$abc$3429$auto$blifparse.cc:525:parse_blif$3458.A[1]      2 1.4ms
+                        $techmap3600$abc$3429$auto$blifparse.cc:525:parse_blif$3469.A[0]      1 1.4ms
+                                                                    $iopadmap$data_in[7]      1 1.4ms
+                                                                                 sda_low      1 1.3ms
+                                                                             data_reg[3]      1 1.2ms
+                                                                              div_cnt[4]      2 1.2ms
+                        $techmap3599$abc$3429$auto$blifparse.cc:525:parse_blif$3466.A[1]      1 1.1ms
+                        $techmap3561$abc$3429$auto$blifparse.cc:525:parse_blif$3464.A[1]      1 1.1ms
+                        $techmap3615$abc$3429$auto$blifparse.cc:525:parse_blif$3438.A[0]      1 1.1ms
+                        $techmap3570$abc$3429$auto$blifparse.cc:525:parse_blif$3434.A[0]      1 1.1ms
+                                                                     bit_cnt[1]$legal$45      1 1.0ms
+                                                                $PACKER_GND_NET$legal$51      1 0.9ms
+                                                                     bit_cnt[0]$legal$43      1 0.9ms
+                                                                $PACKER_GND_NET$legal$35      1 0.9ms
+                                                                     bit_cnt[2]$legal$47      1 0.9ms
+                        $techmap3602$abc$3429$auto$blifparse.cc:525:parse_blif$3465.A[0]      1 0.9ms
+                                                                              rx_byte[7]      1 0.9ms
+                                                                              div_cnt[3]      2 0.8ms
+                                                                $PACKER_GND_NET$legal$27      1 0.8ms
+                                           $abc$3429$auto$fsm_map.cc:170:map_fsm$1933[5]      1 0.8ms
+                                  $abc$3429$auto$opt_dff.cc:219:make_patterns_logic$2141      1 0.8ms
+                        $techmap3582$abc$3429$auto$blifparse.cc:525:parse_blif$3459.A[4]      1 0.8ms
+                                                                              div_cnt[0]      2 0.8ms
+                                                                              div_cnt[1]      2 0.8ms
+                                                                              div_cnt[7]      2 0.8ms
+                        $techmap3596$abc$3429$auto$blifparse.cc:525:parse_blif$3468.A[1]      1 0.8ms
+                        $techmap3586$abc$3429$auto$blifparse.cc:525:parse_blif$3474.A[1]      1 0.7ms
+                        $techmap3591$abc$3429$auto$blifparse.cc:525:parse_blif$3472.A[1]      1 0.7ms
+                        $techmap3601$abc$3429$auto$blifparse.cc:525:parse_blif$3451.A[0]      1 0.7ms
+                                               $abc$3429$flatten\u_tx.$procmux$1823_Y[6]      1 0.7ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$3626      1 0.7ms
+                                                                         $procmux$1729.Y      1 0.7ms
+                                                                              div_cnt[5]      2 0.7ms
+                                                   $abc$3429$auto$rtlil.cc:2401:Not$2155      1 0.7ms
+                                              $auto$alumacc.cc:485:replace_alu$2167.Y[7]      1 0.7ms
+                                                                           u_tx.shreg[5]      1 0.7ms
+                                           $abc$3429$auto$fsm_map.cc:170:map_fsm$1933[1]      1 0.7ms
+                                                             $abc$3429$procmux$1609_Y[5]      1 0.6ms
+                                                                             data_reg[2]      1 0.6ms
+                                           $abc$3429$auto$fsm_map.cc:170:map_fsm$1933[8]      1 0.6ms
+                                           $abc$3429$auto$fsm_map.cc:170:map_fsm$1933[2]      1 0.6ms
+                                                                             data_reg[1]      1 0.6ms
+                                                 $auto$xilinx_dffopt.cc:347:execute$3628      1 0.5ms
+                                           $abc$3429$auto$fsm_map.cc:170:map_fsm$1933[4]      1 0.5ms
+                        $techmap3603$abc$3429$auto$blifparse.cc:525:parse_blif$3463.A[0]      1 0.5ms
+                                                             $abc$3429$procmux$1609_Y[2]      1 0.5ms
+                                           $abc$3429$auto$fsm_map.cc:170:map_fsm$1933[3]      1 0.5ms
+                                              $auto$alumacc.cc:485:replace_alu$2167.Y[4]      1 0.5ms
+                        $techmap3588$abc$3429$auto$blifparse.cc:525:parse_blif$3473.A[0]      1 0.5ms
+                                                                $PACKER_GND_NET$legal$23      1 0.5ms
+                                           $abc$3429$auto$fsm_map.cc:170:map_fsm$1933[0]      1 0.5ms
+                                                                $PACKER_VCC_NET$legal$11      1 0.5ms
+                        $techmap3595$abc$3429$auto$blifparse.cc:525:parse_blif$3470.A[1]      1 0.5ms
+                                                                $PACKER_GND_NET$legal$39      1 0.5ms
+                                                                         $procmux$1619.Y      1 0.5ms
+                        $techmap3573$abc$3429$auto$blifparse.cc:525:parse_blif$3446.A[0]      1 0.5ms
+                                                             $abc$3429$procmux$1609_Y[6]      1 0.5ms
+                                              $auto$alumacc.cc:485:replace_alu$2167.Y[6]      1 0.4ms
+                                               $abc$3429$flatten\u_tx.$procmux$1823_Y[5]      1 0.4ms
+                                                                           u_tx.shreg[2]      1 0.4ms
+                                                                           u_tx.shreg[6]      1 0.4ms
+                                                             $abc$3429$procmux$1609_Y[3]      1 0.4ms
+                                                                           u_tx.shreg[3]      1 0.4ms
+                                                                           u_tx.shreg[4]      1 0.4ms
+                                                                           u_tx.shreg[1]      1 0.4ms
+                                                                             data_reg[7]      1 0.4ms
+                                                                             data_reg[6]      1 0.4ms
+                        $techmap3597$abc$3429$auto$blifparse.cc:525:parse_blif$3467.A[0]      1 0.4ms
+                                              $auto$alumacc.cc:485:replace_alu$2167.Y[0]      1 0.4ms
+                                              $auto$alumacc.cc:485:replace_alu$2167.Y[3]      1 0.4ms
+                                              $auto$alumacc.cc:485:replace_alu$2167.Y[1]      1 0.4ms
+                                                                $PACKER_GND_NET$legal$19      1 0.4ms
+                                                                           u_tx.shreg[0]      1 0.3ms
+                                              $auto$alumacc.cc:485:replace_alu$2167.Y[2]      1 0.3ms
+                                                                $PACKER_GND_NET$legal$31      1 0.3ms
+                                                             $abc$3429$procmux$1609_Y[0]      1 0.3ms
+                                               $abc$3429$flatten\u_tx.$procmux$1823_Y[2]      1 0.3ms
+                                               $abc$3429$flatten\u_tx.$procmux$1823_Y[3]      1 0.3ms
+                                                                             data_reg[5]      1 0.3ms
+                                               $abc$3429$flatten\u_tx.$procmux$1823_Y[4]      1 0.3ms
+                                                             $abc$3429$procmux$1609_Y[7]      1 0.3ms
+                                                             $abc$3429$procmux$1609_Y[4]      1 0.3ms
+                        $techmap3593$abc$3429$auto$blifparse.cc:525:parse_blif$3471.A[0]      1 0.3ms
+                                               $abc$3429$flatten\u_tx.$procmux$1823_Y[0]      1 0.3ms
+                                               $abc$3429$flatten\u_tx.$procmux$1823_Y[1]      1 0.3ms
+                        $techmap3578$abc$3429$auto$blifparse.cc:525:parse_blif$3461.A[0]      1 0.3ms
+                                               $abc$3429$flatten\u_tx.$procmux$1823_Y[7]      1 0.2ms
+                                                                             data_reg[4]      1 0.2ms
+                                                                $PACKER_GND_NET$legal$15      1 0.2ms
+                                                                             data_reg[0]      1 0.2ms
+                                                             $abc$3429$procmux$1609_Y[1]      1 0.2ms
+                                                                                u_rx.clk     62 0.2ms
+                                                                                     scl      1 0.0ms
+                                                                               ack_error      1 0.0ms
+                                                                             data_out[7]      1 0.0ms
+                                                                             data_out[3]      1 0.0ms
+                                           $abc$3429$auto$fsm_map.cc:170:map_fsm$1933[6]      1 0.0ms
+                                           $abc$3429$auto$fsm_map.cc:170:map_fsm$1933[7]      1 0.0ms
+                                                                             data_out[5]      1 0.0ms
+                                                                             data_out[1]      1 0.0ms
+                                             $auto$alumacc.cc:485:replace_alu$2167.CO[3]      1 0.0ms
+                                                                     div_cnt[3]$legal$21      1 0.0ms
+                                                                     div_cnt[2]$legal$17      1 0.0ms
+                                                                 $PACKER_GND_NET$legal$9      1 0.0ms
+                                                                 $PACKER_GND_NET$legal$7      1 0.0ms
+                                                                 $PACKER_GND_NET$legal$3      1 0.0ms
+                                              $auto$alumacc.cc:485:replace_alu$2173.X[2]      1 0.0ms
+        $abc$3429$auto$blifparse.cc:525:parse_blif$3443.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0      1 0.0ms
+                                                                                     sda      2 0.0ms
+                                                                                rd_valid      1 0.0ms
+                                                                                    busy      1 0.0ms
+                                                                $PACKER_GND_NET$legal$49      1 0.0ms
+                                                                     bit_cnt[0]$legal$41      1 0.0ms
+                                                                     div_cnt[7]$legal$37      1 0.0ms
+                                                                     div_cnt[6]$legal$33      1 0.0ms
+                                                                     div_cnt[5]$legal$29      1 0.0ms
+                                                                     div_cnt[4]$legal$25      1 0.0ms
+                                                                     div_cnt[1]$legal$13      1 0.0ms
+                                                                 $PACKER_GND_NET$legal$5      1 0.0ms
+                                                                 $PACKER_GND_NET$legal$1      1 0.0ms
+                                                                            $sda$iobuf_i      0 0.0ms
+                                                                             data_out[6]      1 0.0ms
+                                                                             data_out[4]      1 0.0ms
+                                                                             data_out[2]      1 0.0ms
+                                                                             data_out[0]      1 0.0ms
+                                                                              data_in[7]      2 0.0ms
+                                                                              data_in[6]      2 0.0ms
+                                                                              data_in[5]      2 0.0ms
+                                                                              data_in[4]      2 0.0ms
+                                                                              data_in[3]      2 0.0ms
+                                                                              data_in[2]      2 0.0ms
+                                                                              data_in[1]      2 0.0ms
+                                                                              data_in[0]      2 0.0ms
+                                                                                 addr[6]      2 0.0ms
+                                                                                 addr[5]      2 0.0ms
+                                                                                 addr[4]      2 0.0ms
+                                                                                 addr[3]      2 0.0ms
+                                                                                 addr[2]      2 0.0ms
+                                                                                 addr[1]      2 0.0ms
+                                                                                 addr[0]      2 0.0ms
+                                      $auto$alumacc.cc:485:replace_alu$2173.genblk1.O[3]      0 0.0ms
+                                      $auto$alumacc.cc:485:replace_alu$2173.genblk1.C[3]      0 0.0ms
+                                             $auto$alumacc.cc:485:replace_alu$2167.CO[7]      0 0.0ms
+                                              $auto$alumacc.cc:485:replace_alu$2173.X[1]      1 0.0ms
+                                              $auto$alumacc.cc:485:replace_alu$2167.X[0]      1 0.0ms
+        $abc$3429$auto$blifparse.cc:525:parse_blif$3450.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0      1 0.0ms
+        $abc$3429$auto$blifparse.cc:525:parse_blif$3430.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1      1 0.0ms
+        $abc$3429$auto$blifparse.cc:525:parse_blif$3430.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1      1 0.0ms
+        $abc$3429$auto$blifparse.cc:525:parse_blif$3430.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0      1 0.0ms
+                                                                                   start      2 0.0ms
+                                                                                      rw      2 0.0ms
+                                                                                     rst      2 0.0ms
+                                                                                     clk      2 0.0ms
+Info: Router2 time 1.51s
+Info: Running router1 to check that route is legal...
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 0 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:          0 |        0          0 |    0     0 |         0|       0.00       0.00|
+Info: Routing complete.
+Info: Router1 time 0.00s
+Info: Checksum: 0x4d9cd54a
+
+Info: Critical path report for clock 'u_rx.clk' (posedge -> posedge):
+Info: curr total
+Info:  0.1  0.1  Source $auto$ff.cc:266:slice$3166.Q
+Info:  0.4  0.5    Net phase[0] budget 6.134000 ns (84,28) -> (84,29)
+Info:                Sink $abc$3429$auto$blifparse.cc:525:parse_blif$3432.A2
+Info:  0.2  0.7  Source $abc$3429$auto$blifparse.cc:525:parse_blif$3432.O5
+Info:  2.7  3.3    Net $abc$3429$auto$blifparse.cc:525:parse_blif$3443.A[3] budget 7.694000 ns (84,29) -> (104,65)
+Info:                Sink $abc$3429$auto$blifparse.cc:525:parse_blif$3454.A4
+Info:  0.2  3.5  Source $abc$3429$auto$blifparse.cc:525:parse_blif$3454.O5
+Info:  0.8  4.3    Net $abc$3429$auto$opt_dff.cc:219:make_patterns_logic$2156 budget 3.289000 ns (104,65) -> (104,65)
+Info:                Sink $auto$ff.cc:266:slice$3153.CE
+Info:  0.1  4.4  Setup $auto$ff.cc:266:slice$3153.CE
+Info: 0.5 ns logic, 3.9 ns routing
+
+Info: Max frequency for clock 'u_rx.clk': 227.95 MHz (PASS at 50.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 1 endpoint(s)
+Info:          + represents [1,1) endpoint(s)
+Info: [ 15613,  15798) |******** 
+Info: [ 15798,  15983) | 
+Info: [ 15983,  16168) | 
+Info: [ 16168,  16353) |**** 
+Info: [ 16353,  16538) |***** 
+Info: [ 16538,  16723) |******** 
+Info: [ 16723,  16908) |******** 
+Info: [ 16908,  17093) |***** 
+Info: [ 17093,  17278) |***** 
+Info: [ 17278,  17463) |******* 
+Info: [ 17463,  17648) |********* 
+Info: [ 17648,  17833) |******* 
+Info: [ 17833,  18018) |***** 
+Info: [ 18018,  18203) |***** 
+Info: [ 18203,  18388) |*** 
+Info: [ 18388,  18573) | 
+Info: [ 18573,  18758) | 
+Info: [ 18758,  18943) | 
+Info: [ 18943,  19128) |************* 
+Info: [ 19128,  19313) |****** 
+Info: Running post-routing legalisation...
